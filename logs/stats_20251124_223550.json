@@ -1,0 +1,46 @@
+{
+  "games": 1,
+  "rounds": 0,
+  "timestamp": "2025-11-24T22:35:50.570074",
+  "players": {
+    "0": {
+      "total_reward": 0.0,
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "total_rounds": 2,
+      "action_counts": {
+        "hit": 10,
+        "stand": 8,
+        "split": 0,
+        "double": 0
+      }
+    },
+    "1": {
+      "total_reward": 1.0,
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "total_rounds": 2,
+      "action_counts": {
+        "hit": 0,
+        "stand": 0,
+        "split": 0,
+        "double": 1
+      }
+    },
+    "2": {
+      "total_reward": 1.0,
+      "wins": 1,
+      "losses": 0,
+      "draws": 1,
+      "total_rounds": 2,
+      "action_counts": {
+        "hit": 0,
+        "stand": 0,
+        "split": 0,
+        "double": 0
+      }
+    }
+  }
+}

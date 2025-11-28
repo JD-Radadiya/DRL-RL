@@ -1,0 +1,58 @@
+================================================================================
+Multi-Player Blackjack Game Log - 3 Players
+Started: 2025-11-24 22:35:50
+================================================================================
+
+Game 1 | Round 1 | Player 1: Hand=['K', 'Q'] (val=20) | Reward=+1.00 | Result=win
+Game 1 | Round 1 | Player 2: Hand=['5', '10'] (val=15) | Reward=-1.00 | Result=lose
+Game 1 | Round 1 | Player 3: Hand=['9', '8'] (val=17) | Reward=+0.00 | Result=draw
+Game 1 | Round 2 | Player 1: Hand=['K', '5', '9'] (val=24) | Reward=-1.00 | Result=bust
+Game 1 | Round 2 | Player 2: Hand=['A', '10'] (val=21) | Reward=+2.00 | Result=win_doubled
+Game 1 | Round 2 | Player 3: Hand=['J', 'J'] (val=20) | Reward=+1.00 | Result=win
+--------------------------------------------------------------------------------
+GAME 1 SUMMARY:
+  Dealer final value: 18
+  Player 1: Total Reward = +0.00
+  Player 2: Total Reward = +1.00 🏆
+  Player 3: Total Reward = +1.00 🏆
+--------------------------------------------------------------------------------
+
+
+================================================================================
+OVERALL STATISTICS
+================================================================================
+Total Games: 1
+Total Rounds: 0
+
+Player 1:
+  Total Reward: +0.00
+  Average Reward: +0.000
+  Win Rate: 50.0%
+  Loss Rate: 50.0%
+  Draw Rate: 0.0%
+  Action Distribution:
+    Hit     : 55.6%
+    Stand   : 44.4%
+    Split   : 0.0%
+    Double  : 0.0%
+
+Player 2:
+  Total Reward: +1.00
+  Average Reward: +0.500
+  Win Rate: 50.0%
+  Loss Rate: 50.0%
+  Draw Rate: 0.0%
+  Action Distribution:
+    Hit     : 0.0%
+    Stand   : 0.0%
+    Split   : 0.0%
+    Double  : 100.0%
+
+Player 3:
+  Total Reward: +1.00
+  Average Reward: +0.500
+  Win Rate: 50.0%
+  Loss Rate: 0.0%
+  Draw Rate: 50.0%
+
+================================================================================
